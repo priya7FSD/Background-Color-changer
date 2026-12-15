@@ -1,0 +1,129 @@
+body{
+    background-color: steelblue;
+    min-height: 100vh;
+    margin: 0px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    overflow-x:hidden;
+    
+
+    
+}
+
+/* Common blob styling */
+.blob {
+    position: fixed;
+    width: 250px;
+    height: 250px;
+    z-index: -1;
+    pointer-events: none;
+}
+
+/* Top-left corner */
+.blob-top {
+    top: -120px;
+    left: -100px;
+    background-color: #b8a7ff;
+    border-radius: 35% 65% 70% 30%;
+    transform: rotate(-25deg);
+}
+
+/* Bottom-right corner */
+.blob-bottom {
+    bottom: -120px;
+    right: -100px;
+    background-color: #b8a7ff;
+    border-radius: 65% 35% 30% 70%;
+    transform: rotate(-25deg);
+}
+
+h1{
+    text-align: center;
+    
+}
+
+#box{
+    display:flex;
+
+    flex-direction: row;
+    justify-content: space-evenly;
+    border: 2px solid white;
+    background-color: aliceblue;
+    width:900px;
+    height: auto;
+    padding:20px;
+    border-radius: 10px;
+
+
+
+
+}
+button{
+    border-radius: 100%;
+    padding:40px;
+    
+}
+#red{
+    background-color: red;
+    border-color:white;
+     border-width: 5px;
+}
+#green{
+    background-color: green;
+    border-color:white;
+     border-width: 5px;
+}
+#blue{
+    background-color: blue;
+    border-color:white;
+     border-width: 5px;
+}
+#yellow{
+    background-color: yellow;
+    border-color:white;
+    border-width: 5px;
+}
+.b1{
+    border: 2px solid rgb(237, 124, 124);
+    padding: 30px;
+    border-radius: 10px;
+    background-color: rgb(237, 124, 124);
+}
+
+.b2{
+    border: 2px solid rgb(63, 193, 63);
+    padding: 30px;
+    border-radius: 10px;
+    background-color: rgb(63, 193, 63);
+}
+
+.b3{
+    border: 2px solid rgb(147, 125, 238);
+    padding: 30px;
+    border-radius: 10px;
+    background-color: rgb(147,125,238);
+}
+
+.b4{
+    border: 2px solid rgb(228, 228, 96);
+    padding: 30px;
+    border-radius: 10px;
+    background-color: rgb(228, 228, 96);
+}
+#selectedColor{
+    padding: 40px;
+    border: 2px solid white;
+    border-radius: 10px;
+    background-color: aliceblue;
+    width:850px;
+    height:20px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: larger;
+
+}
+.para,.heading{
+    color: azure;
+}
+
